@@ -272,7 +272,8 @@
 				"menueditor-ui-notices"
 			],
 			"dependencies": [
-				"oojs-ui.styles.icons-alerts"
+				"oojs-ui.styles.icons-alerts",
+				"mediawiki.jqueryMsg"
 			]
 		}
 	},
