@@ -1,15 +1,44 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"menueditor-desc": "مینو صفحیاں کیتے گرافیکل ایڈیٹر",
+	"menueditor-ui-menu-wiki-link-label": "وکی لنک",
+	"menueditor-ui-menu-wiki-link-label-edit": "وکی لنک وچ ترمیم کرو",
+	"menueditor-ui-menu-wiki-link-help": "وکی صفحے دا لنک",
 	"menueditor-ui-menu-two-fold-link-spec-label": "لنک",
+	"menueditor-ui-menu-two-fold-link-spec-label-edit": "لنک وچ ترمیم کرو",
+	"menueditor-ui-menu-two-fold-link-spec-help": "لنک تصریح۔<br>ہدف تھی سڳدا ہے:<ul><li>پیغام چابی، جیہڑی صفحہ ناں وچ بدلدی ہے</li><li>بیرونی لنک</li><li>وکی تے صفحے دا ناں</li><li>انٹرویکی لنک</li></ul>",
+	"menueditor-ui-menu-raw-text-label": "متن یا پیغام چابی",
+	"menueditor-ui-menu-raw-text-label-edit": "متن یا پیغام چابی وچ ترمیم کرو",
+	"menueditor-ui-menu-keyword-label": "کلیدی لفظ",
+	"menueditor-ui-menu-keyword-label-edit": "کلیدی لفظ وچ ترمیم کرو",
+	"menueditor-ui-menu-keyword-help": "دستیاب '''کلیدی لفظاں''' وچوں ہک، جیہڑا مناسب وِجٹ ݙکھاسی",
+	"menueditor-ui-form-field-keyword": "کلیدی لفظ",
+	"menueditor-ui-form-field-text": "متن یا پیغام چابی",
+	"menueditor-ui-form-field-target": "لنک ہدف",
+	"menueditor-ui-form-field-label": "لنک لیبل",
 	"menueditor-ui-dialog-action-done": "تھی ڳیا",
 	"menueditor-ui-dialog-action-cancel": "منسوخ",
+	"menueditor-ui-node-type-selector-label": "نوڈ ونکی",
+	"menueditor-ui-submit": "محفوظ کرو",
 	"menueditor-ui-cancel": "منسوخ",
+	"menueditor-ui-redlink-notice": "ایہ مینو ہݨ تائیں موجود کائنی!",
 	"menueditor-action-menueditsource": "ماخذ وچ لکھو",
+	"menueditor-action-menuedit": "ترمیم کرو",
+	"menueditor-ui-dialog-title": "عنصر وچ ترمیم کرو",
+	"menueditor-ui-mediawiki-sidebar-keyword-label-edit": "کلیدی لفظ وچ ترمیم کرو",
+	"menueditor-ui-mediawiki-sidebar-keyword-label": "کلیدی لفظ",
+	"menueditor-toolbar-cancel": "ترمیم منسوخ کرو",
 	"menueditor-toolbar-add-label": "عنصر شامل کرو",
 	"menueditor-ui-edit-label": "لکھو",
-	"menueditor-toolbar-save": "بچاؤ"
+	"menueditor-ui-add-sub-element-label": "ذیلی عنصر شامل کرو",
+	"menueditor-footerlinks-banner-text": "کجھ لنک ایکسٹینشناں خودکار شامل کر سڳدیاں ہن۔ ہور ڄاݨݨ کیتے ایکسٹینشن دی ترتیب ݙیکھو۔",
+	"menueditor-toolbar-save": "بچاؤ",
+	"menueditor-ui-cancel-confirmation": "کیا تساں واقعی ترمیم منسوخ کرݨا چاہندے ہو؟ ساریاں غیر محفوظ تبدیلیاں ضائع تھی ویسن۔",
+	"menueditor-ui-notices": "نوٹس",
+	"menueditor-ui-oldrevision-notice": "تساں ایں صفحے دی پراݨی نظرثانی وچ ترمیم کریندے پئے ہو۔ جے تساں اینکوں محفوظ کرو، تاں ایں نظرثانی دے بعد کیتیاں ڳئیاں تبدیلیاں ضائع تھی ویسن۔"
 }
